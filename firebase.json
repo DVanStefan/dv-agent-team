@@ -1,0 +1,20 @@
+{
+  "hosting": {
+    "public": "web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "run": {
+          "serviceId": "dv-agent-command-center",
+          "region": "us-west1"
+        }
+      }
+    ]
+  }
+}
+
