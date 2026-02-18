@@ -4,7 +4,7 @@
   "description": "",
   "main": "src/cli.js",
   "scripts": {
-    "start": "node src/cli.js run",
+    "start": "node server/index.js",
     "run": "node src/cli.js run",
     "chat": "node src/cli.js chat",
     "ingest": "node src/cli.js ingest",
