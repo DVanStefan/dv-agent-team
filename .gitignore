@@ -8,3 +8,5 @@ firebase-debug.log
 dashboard.out.log
 dashboard.err.log
 secrets/
+
+.git_backup*
